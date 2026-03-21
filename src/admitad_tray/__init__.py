@@ -1,0 +1,1 @@
+"""Admitad tray package."""

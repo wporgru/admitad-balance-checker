@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "admitad-tray"
+version = "0.1.0"
+description = "Windows tray utility for Admitad balance monitoring"
+requires-python = ">=3.11"
+readme = "README.md"
+
+dependencies = [
+  "requests>=2.32.0",
+  "pystray>=0.19.5",
+  "Pillow>=10.4.0",
+  "python-dotenv>=1.0.1",
+  "winotify>=1.1.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
