@@ -11,7 +11,7 @@ class AppConfig:
     currency: str = "RUB"
     threshold: float = 1000.0
     poll_interval_seconds: int = 3600
-    open_url: str = "https://store.admitad.com/ru/webmaster/websites/1118167/"
+    open_url: str = "https://www.admitad.com/affiliate-publishers/?ref=87b774593f"
 
 
 def load_config(env: Mapping[str, str] | None = None) -> AppConfig:
@@ -28,5 +28,8 @@ def load_config(env: Mapping[str, str] | None = None) -> AppConfig:
         currency=source.get("ADMITAD_CURRENCY", "RUB"),
         threshold=float(source.get("ADMITAD_THRESHOLD", "1000")),
         poll_interval_seconds=int(source.get("ADMITAD_POLL_INTERVAL_SECONDS", "3600")),
-        open_url=source.get("ADMITAD_OPEN_URL", "https://store.admitad.com/ru/webmaster/websites/1118167/"),
+        open_url=source.get(
+            "ADMITAD_OPEN_URL",
+            "https://www.admitad.com/affiliate-publishers/?ref=87b774593f",
+        ),
     )

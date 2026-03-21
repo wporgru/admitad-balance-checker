@@ -30,6 +30,12 @@
 - Открытие страницы Admitad по клику
 - Автозапуск через реестр Windows (`HKCU\Software\Microsoft\Windows\CurrentVersion\Run`)
 
+## Поддержка автора
+
+Если вы хотите отблагодарить автора, зарегистрируйтесь, пожалуйста, в Admitad по его реферальной ссылке:
+
+[https://www.admitad.com/affiliate-publishers/?ref=87b774593f](https://www.admitad.com/affiliate-publishers/?ref=87b774593f)
+
 ## Стек
 
 - Python 3.11+
