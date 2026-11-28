@@ -38,7 +38,7 @@ English version: [README.en.md](README.en.md)
 
 [https://www.admitad.com/affiliate-publishers/?ref=87b774593f](https://www.admitad.com/affiliate-publishers/?ref=87b774593f)
 
-Сайт автора: [https://wp.org.ru](https://wp.org.ru))
+Сайт автора: [https://wp.org.ru](https://wp.org.ru)
 
 ## Стек
 
